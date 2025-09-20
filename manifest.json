@@ -1,0 +1,20 @@
+{
+  "name": "Media Wizard",
+  "description": "Media Downloader",
+  "version": "0.0.0.1",
+  "permissions": ["storage", "activeTab", "scripting", "cookies"],
+  "manifest_version": 3,
+  "icons":{
+    "16": "Images/MediaWizardIcon.ico",
+    "32": "Images/MediaWizardIcon.ico",
+    "48": "Images/MediaWizardIcon.ico",
+    "128": "Images/MediaWizardIcon.ico"
+  },
+  "host_permissions":[
+    "https://*.youtube.com/*"
+  ],
+  "action": {
+    "default_popup": "hello.html",
+    "default_icon": "Images/mediaWizardIconBkg.png"
+  }
+}

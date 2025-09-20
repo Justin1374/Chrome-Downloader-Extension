@@ -1,0 +1,37 @@
+<html>
+
+    <head>
+        <title>Media Wizard</title>
+        <link rel="stylesheet" href="mainStyleSheet.css">
+    </head>
+
+  <body>
+    <div class="popup-container">
+      <h1>
+        Media Wizard
+      </h1>
+
+      <p>Easily download media files!</p>
+      <label>Enter the link:</label>
+      <input type="text" id="urlInputBox">
+      <button id="downloadButton">Download</button>
+
+      <div class="options">
+        <div class="option">
+          <label for="downloadType">Video Download:</label>
+          <input id="downloadType" type="checkbox" name="downloadType">
+        </div>
+
+        <div class="option">
+          <label for="passCookies">Pass cookies:</label>
+          <input id="passCookies" type="checkbox" name="passCookies">
+        </div>
+      </div>
+    </div>
+
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+  </body>
+
+</html>
